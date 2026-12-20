@@ -1,7 +1,7 @@
 {
   "name": "p5-watchface",
   "author": "A.C.3",
-  "version": "2.0.3",
+  "version": "2.0.4",
   "keywords": [
     "pebble-app"
   ],
@@ -840,7 +840,7 @@
         {
             "type": "raw",
             "name": "WEATHER_SNOW",
-            "file": "images/weather/snow.apng"
+            "file": "images/weather/snow_p5r.apng"
         },
         {
             "type": "raw",
